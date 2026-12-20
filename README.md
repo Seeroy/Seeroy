@@ -1,44 +1,60 @@
-### 👋 Привет, меня зовут Илья. Мой ник читается как Серой :)
+# Привет, я Илья "seeeroy" 👋
 
-- Опыт: 5 лет в вебе, из них 3 года коммерческой разработки
+Full-stack разработчик. В веб-разработке 5 лет, из них 3 года коммерческой разработки.
 
-# Умею в
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-000?style=for-the-badge&logo=bun&logoColor=fff)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=fff)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=fff)
+[Портфолио ↗](https://seeeroy.ru) · [Telegram ↗](https://t.me/seeeroy)
 
-# Базы данных
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Postgres](https://img.shields.io/badge/Postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
+## Технологии
 
-# Фреймворки и тулзы
-![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&logoColor=%23FFFFFF)
-![grammY](https://img.shields.io/badge/grammY-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
-![Ionic](https://img.shields.io/badge/Ionic-%233880FF.svg?style=for-the-badge&logo=Ionic&logoColor=white)
-![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white)
-![TanStack Query](https://img.shields.io/badge/TanStack%20Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white)
-![MobX](https://img.shields.io/badge/MobX-FF9955?style=for-the-badge&logo=mobx&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000?style=for-the-badge&logo=shadcnui&logoColor=fff)
+**Языки и веб**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-242831?style=for-the-badge&logo=typescript&logoColor=61A0FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-242831?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-242831?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-242831?style=for-the-badge&logo=css&logoColor=72A8FF)
+![Java](https://img.shields.io/badge/Java-242831?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-242831?style=for-the-badge&logo=python&logoColor=FFD343)
+
+**Frontend и приложения**
+
+![React](https://img.shields.io/badge/React-242831?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-242831?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-242831?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-242831?style=for-the-badge&logo=shadcnui&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack%20Query-242831?style=for-the-badge&logo=reactquery&logoColor=FF4154)
+![Zustand](https://img.shields.io/badge/Zustand-242831?style=for-the-badge&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-242831?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-242831?style=for-the-badge&logo=expo&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-242831?style=for-the-badge&logo=electron&logoColor=9FEAF9)
+
+**Backend**
+
+![Node.js](https://img.shields.io/badge/Node.js-242831?style=for-the-badge&logo=nodedotjs&logoColor=79C65B)
+![Bun](https://img.shields.io/badge/Bun-242831?style=for-the-badge&logo=bun&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-242831?style=for-the-badge&logo=nestjs&logoColor=EA496E)
+![Express.js](https://img.shields.io/badge/Express.js-242831?style=for-the-badge&logo=express&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-242831?style=for-the-badge&logo=socketdotio&logoColor=white)
+![grammY](https://img.shields.io/badge/grammY-242831?style=for-the-badge&logo=telegram&logoColor=51B5EA)
+
+**Базы данных**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-242831?style=for-the-badge&logo=postgresql&logoColor=86B5E4)
+![Prisma](https://img.shields.io/badge/Prisma-242831?style=for-the-badge&logo=prisma&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-242831?style=for-the-badge&logo=mongodb&logoColor=4DBB80)
+![SQLite](https://img.shields.io/badge/SQLite-242831?style=for-the-badge&logo=sqlite&logoColor=79D8F7)
+![Redis](https://img.shields.io/badge/Redis-242831?style=for-the-badge&logo=redis&logoColor=FF615B)
+
+**Инфраструктура и инструменты**
+
+![Docker](https://img.shields.io/badge/Docker-242831?style=for-the-badge&logo=docker&logoColor=5BA6FF)
+![Nginx](https://img.shields.io/badge/Nginx-242831?style=for-the-badge&logo=nginx&logoColor=55C89E)
+![Linux](https://img.shields.io/badge/Linux-242831?style=for-the-badge&logo=linux&logoColor=FCC624)
+![Bash](https://img.shields.io/badge/Bash-242831?style=for-the-badge&logo=gnubash&logoColor=91D58B)
+
+## Мои проекты
+
+<a href="https://github.com/Seeroy/kubek-minecraft-dashboard"><img src="https://seeroy.github.io/Seeroy/assets/projects/kubek.png" width="66%" alt="Kubek — бесплатная панель управления серверами Minecraft с открытым исходным кодом. Завершён. Bun, TypeScript, Next.js, NestJS, Socket.io, SQLite."></a>
+
+<a href="https://github.com/Seeroy/MosaicOne"><img src="https://seeroy.github.io/Seeroy/assets/projects/mosaicone.png" width="66%" alt="MosaicOne — личный ИИ-хаб с ассистентом в браузере и Telegram. Завершён. Bun, TypeScript, Next.js, NestJS, grammY, Prisma, PostgreSQL, Redis, Docker."></a>
+
+<a href="https://kaifpak.seeeroy.ru"><img src="https://seeroy.github.io/Seeroy/assets/projects/kaifpak.png" width="66%" alt="Kaifpak — конструктор сборок Minecraft с экспортом в .mrpack и автоматическим подбором зависимостей. Бета. Bun, TypeScript, Next.js, Tailwind CSS, Prisma, PostgreSQL, Docker."></a>
